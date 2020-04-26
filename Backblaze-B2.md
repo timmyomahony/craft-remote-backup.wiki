@@ -6,23 +6,73 @@ composer require gliterd/backblaze-b2
 
 ## Configure Backblaze
 
-Login to your Backblaze account and make sure you have enabled B2 storage in your `Account > Settings`
+Login to your Backblaze account and make sure you have enabled B2 storage in your `Account > Settings`:
+
+![](images/Screenshot 2020-04-26 at 18.26.22.png)
 
 ## Create Master Key ID and App ID
 
-This is a little bit confusing. To talk to the Backblaze B2 API we need a key pair. There are two types of key pairs you can create with Backblaze: a master key pair or an application keypair. The latter application keypair gives you more control, but PHP SDK library only supports the former master keypairs. To add to the confusion the term "master key id" and "master app key id" are new terms for what was previously called an "account id" and "master key".
+This is a little bit confusing. To talk to the Backblaze B2 API we need a key pair. There are two types of key pairs you can create with Backblaze: 
+
+- a *master* key pair or 
+- an *application* keypair.
+
+The latter application keypair gives you more control, but PHP SDK library only supports the former master keypairs.
+
+To add to the confusion the term "master key id" and "master app key id" are new terms for what was previously called an "account id" and "master key".
 
 Go to the "App Keys" section in the Backblaze dashboard. You'll need to generate a new master keypair as the key id is only visible once:
 
+![](images/Screenshot 2020-04-26 at 19.19.26.png)
 
 
-https://help.backblaze.com/hc/en-us/articles/360022330274-Locating-the-Master-Application-Key-and-Master-Application-Key-ID-Pair
+
+So here:
+
+- "keyID" = Our master key id
+- "applicationKey" = Our master application key
+
+We'll use these values to configure Remote Backup so jot them down as the application key won't be visible again.
+
+Here is more info on the master keypair:
+
+- https://help.backblaze.com/hc/en-us/articles/360022330274-Locating-the-Master-Application-Key-and-Master-Application-Key-ID-Pair
+
+## Create a Bucket
+
+Next we'll create a bucket to hold our backups. Go to the "buckets" sidebar menu item:
+
+![](images/Screenshot 2020-04-26 at 19.28.11.png)
+
+And create a new private bucket:
+
+![](images/Screenshot 2020-04-26 at 19.28.19.png)
+
+It should look like this:
+
+![](images/Screenshot 2020-04-26 at 19.28.31.png)
+
+Take note of the bucket ID as we'll be using it in the next step.
 
 ## Create Environment Variables
 
+We now need to configure Remote Backup to use our bucket. The best way to do this is to create some environment variables in our Craft project's `.env` file:
+
 ```
-BACKBLAZE_B2_KEY_ID=""
-BACKBLAZE_B2_KEY_APP_ID=""
-BACKBLAZE_B2_BUCKET_NAME="timmyomahony-test"
+BACKBLAZE_B2_MASTER_KEY_ID="..."
+BACKBLAZE_B2_MASTER_APP_KEY="..."
+BACKBLAZE_B2_BUCKET_ID="32d55937bbf5b7707b1c0e12"
 BACKBLAZE_B2_BACKUP_PREFIX="craft-backups/craft-test"
 ```
+
+And then reference these in the settings page of Remote Sync:
+
+![](images/Screenshot 2020-04-26 at 19.59.46.png)
+
+Alternatively you can just enter these values directly into the input boxes, but this means these values will be committed to your `projects.yaml` file.
+
+You should now be ready to start creating backups.
+
+## Troubleshooting
+
+If you encounter errors while creating backups you should check the `storage/logs/web.log` and search for "B2" or "errors" to get more details. Usually it's an issue with credentials. 
