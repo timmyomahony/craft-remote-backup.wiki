@@ -50,7 +50,7 @@ It should look like this:
 
 [[images/Screenshot 2020-04-26 at 19.28.31.png]]
 
-Take note of the bucket ID as we'll be using it in the next step.
+Take note of the bucket name as we'll be using it in the next step.
 
 ## Create Environment Variables
 
@@ -59,7 +59,7 @@ We now need to configure Remote Backup to use our bucket. The best way to do thi
 ```
 BACKBLAZE_B2_MASTER_KEY_ID="..."
 BACKBLAZE_B2_MASTER_APP_KEY="..."
-BACKBLAZE_B2_BUCKET_ID="32d55937bbf5b7707b1c0e12"
+BACKBLAZE_B2_BUCKET_NAME="feral-backups"
 BACKBLAZE_B2_BACKUP_PREFIX="craft-backups/craft-test"
 ```
 
