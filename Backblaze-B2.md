@@ -8,7 +8,7 @@ composer require gliterd/backblaze-b2
 
 Login to your Backblaze account and make sure you have enabled B2 storage in your `Account > Settings`:
 
-![](images/Screenshot 2020-04-26 at 18.26.22.png)
+[[images/Screenshot 2020-04-26 at 18.26.22.png]]
 
 ## Create Master Key ID and App ID
 
@@ -23,9 +23,7 @@ To add to the confusion the term "master key id" and "master app key id" are new
 
 Go to the "App Keys" section in the Backblaze dashboard. You'll need to generate a new master keypair as the key id is only visible once:
 
-![](images/Screenshot 2020-04-26 at 19.19.26.png)
-
-
+[[images/Screenshot 2020-04-26 at 19.19.26.png]]
 
 So here:
 
@@ -42,15 +40,15 @@ Here is more info on the master keypair:
 
 Next we'll create a bucket to hold our backups. Go to the "buckets" sidebar menu item:
 
-![](images/Screenshot 2020-04-26 at 19.28.11.png)
+[[images/Screenshot 2020-04-26 at 19.28.11.png]]
 
 And create a new private bucket:
 
-![](images/Screenshot 2020-04-26 at 19.28.19.png)
+[[images/Screenshot 2020-04-26 at 19.28.19.png]]
 
 It should look like this:
 
-![](images/Screenshot 2020-04-26 at 19.28.31.png)
+[[images/Screenshot 2020-04-26 at 19.28.31.png]]
 
 Take note of the bucket ID as we'll be using it in the next step.
 
@@ -67,7 +65,7 @@ BACKBLAZE_B2_BACKUP_PREFIX="craft-backups/craft-test"
 
 And then reference these in the settings page of Remote Sync:
 
-![](images/Screenshot 2020-04-26 at 19.59.46.png)
+[[images/Screenshot 2020-04-26 at 19.59.46.png]]
 
 Alternatively you can just enter these values directly into the input boxes, but this means these values will be committed to your `projects.yaml` file.
 
