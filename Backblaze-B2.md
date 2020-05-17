@@ -69,7 +69,7 @@ BACKBLAZE_B2_BUCKET_PATH="craft-backups/craft-test"
 
 And then reference these in the settings page of Remote Sync:
 
-[[images/Screenshot 2020-04-26 at 20.58.16.png]]
+[[images/Screenshot 2020-05-17 at 23.53.02.png]]
 
 Alternatively you can just enter these values directly into the input boxes, but this means these values will be committed to your `projects.yaml` file.
 
