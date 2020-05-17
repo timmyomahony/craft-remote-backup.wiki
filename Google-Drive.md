@@ -7,3 +7,76 @@ To use Google Drive, first make sure to install the official PHP SDK [`google/ap
 ```sh
 composer require google/apiclient:"^2.0"
 ```
+
+## Setup Google Drive
+
+First go to the [PHP Quickstart example](https://developers.google.com/drive/api/v3/quickstart/php) and click the "Enable the Drive API" button (while logged into your Google Drive):
+
+Give your project a name and accept the agreement:
+
+[[images/Screenshot 2020-05-17 at 14.09.30.png]]
+
+This will bring up a dialog to configure your OAuth client. Select "Desktop App":
+
+[[images/Screenshot 2020-05-17 at 13.51.42.png]]
+
+You'll then be given your credentials:
+
+[[images/Screenshot 2020-05-17 at 13.52.55.png]]
+
+Make sure to download the "client configuration" and note your Client ID and Client Secret:
+
+[[images/Screenshot 2020-05-17 at 13.53.36.png]]
+
+**Note:** the page is actually just creating a Google Cloud Platform project and API credentials in the background.
+
+## Configure Remote Backup
+
+We now need to add our credentials to Remote Backup. The easiest way to do this is to open the `credentials.json` that you downloaded from the previous step and add the values your project's `.env` file:
+
+```sh
+GOOGLE_DRIVE_CLIENT_ID="..."
+GOOGLE_DRIVE_CLIENT_SECRET="..."
+GOOGLE_DRIVE_REDIRECT_URL="http://localhost:8888/admin/remote-backup/google-drive/auth-redirect"
+GOOGLE_DRIVE_PROJECT_NAME="..."
+```
+
+- `GOOGLE_DRIVE_CLIENT_ID` is the `client_id` from the `credentials.json`
+- `GOOGLE_DRIVE_CLIENT_SECRET` is the `client_secret`
+- `GOOGLE_DRIVE_CLIENT_SECRET` is the `project_id`
+- `GOOGLE_DRIVE_REDIRECT_URL` is the URL that Google will redirect back to after OAuth is complete. The only change you should make here is the port. I'm using MAMP which runs all my local projects on 8888. The host and path must match the above example.
+
+Now open the Remote Backup setting page and connect these environment variables:
+
+[[images/Screenshot 2020-05-17 at 14.24.40.png]]
+
+### Folder Configuration
+
+You can configure the folder within your Google Drive to send backups using the "Google Drive Folder ID" setting.
+
+This can be:
+
+- a folder within your personal Google Drive
+- a team drive
+- a folder within a team drive
+
+To configure this, you need to get the ID of the folder you want to use. The easiest way to do this is to log in Google Drive and navigate to the folder you want to use. Then grab the ID from the URL bar:
+
+[[images/Screenshot 2020-05-17 at 14.20.51.png]]
+
+## Authenticate via OAuth
+
+Click the "Authenticate with Google Drive" button down the bottom of the settings page.
+
+[[images/Screenshot 2020-05-17 at 14.25.50.png]]
+
+This will take you to Google to start the OAuth flow.
+
+[[images/Screenshot 2020-05-17 at 14.28.39.png]]
+
+You should be returned to the `/admin/remote-backup/google-drive/auth-redirect` path which should display a success message:
+
+[[images/Screenshot 2020-05-17 at 14.44.52.png]]
+
+In the background, a new token file has been saved to `storage/remote-backup/google-drive-remote-backup-token.json` which will be used to connect to Google Drive.
+
