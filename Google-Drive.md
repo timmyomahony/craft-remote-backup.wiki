@@ -12,6 +12,8 @@ composer require google/apiclient:"^2.0"
 
 First go to the [PHP Quickstart example](https://developers.google.com/drive/api/v3/quickstart/php) and click the "Enable the Drive API" button (while logged into your Google Drive):
 
+[[images/Screenshot 2020-05-17 at 13.51.42.png]]
+
 Give your project a name and accept the agreement:
 
 [[images/Screenshot 2020-05-17 at 14.09.30.png]]
