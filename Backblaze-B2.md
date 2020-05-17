@@ -75,7 +75,7 @@ Alternatively you can just enter these values directly into the input boxes, but
 
 You should now be ready to start creating backups.
 
-## Bucket Prefix
+## Optional Folder Path
 
 You can add an optional bucket prefix, which is a just a folder path within your bucket to save backups. Make sure the path doesn't beging or end with a slash and also only contains letters, numbers and `-`/`_`:
 
