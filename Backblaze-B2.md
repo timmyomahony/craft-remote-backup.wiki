@@ -10,7 +10,7 @@ composer require gliterd/backblaze-b2:^1.3.0
 
 ## Configure Backblaze
 
-Login to your Backblaze account and make sure you have enabled B2 storage in your `Account > Settings`:
+Login to your Backblaze account and make sure you have enabled B2 storage in your `My Account > My Settings`:
 
 [[images/Screenshot 2020-04-26 at 18.26.22.png]]
 
@@ -64,16 +64,34 @@ We now need to configure Remote Backup to use our bucket. The best way to do thi
 BACKBLAZE_B2_MASTER_KEY_ID="..."
 BACKBLAZE_B2_MASTER_APP_KEY="..."
 BACKBLAZE_B2_BUCKET_NAME="feral-backups"
-BACKBLAZE_B2_BACKUP_PREFIX="craft-backups/craft-test"
+BACKBLAZE_B2_BUCKET_PATH="craft-backups/craft-test"
 ```
 
 And then reference these in the settings page of Remote Sync:
 
-[[images/Screenshot 2020-04-26 at 20.58.16.png]]
+[[images/Screenshot 2020-05-17 at 23.53.02.png]]
 
 Alternatively you can just enter these values directly into the input boxes, but this means these values will be committed to your `projects.yaml` file.
 
 You should now be ready to start creating backups.
+
+## Optional Bucket Folder Path
+
+[[images/Screenshot 2020-05-17 at 23.49.29.png]]
+
+You can add an optional folder path within your bucket to save backups. Make sure the path doesn't beging or end with a slash and also only contains letters, numbers and `-`/`_`:
+
+Valid examples:
+
+- `project-xyz/backups`
+- `my-backups`
+
+Invalid example:
+
+- `Project XYZ/backups`
+- `/project-xyz/backups`
+- `/my-backups`
+- `my-backups/`
 
 ## Troubleshooting
 
