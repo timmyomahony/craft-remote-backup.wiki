@@ -64,7 +64,7 @@ We now need to configure Remote Backup to use our bucket. The best way to do thi
 BACKBLAZE_B2_MASTER_KEY_ID="..."
 BACKBLAZE_B2_MASTER_APP_KEY="..."
 BACKBLAZE_B2_BUCKET_NAME="feral-backups"
-BACKBLAZE_B2_BACKUP_PREFIX="craft-backups/craft-test"
+BACKBLAZE_B2_BUCKET_PATH="craft-backups/craft-test"
 ```
 
 And then reference these in the settings page of Remote Sync:
@@ -75,11 +75,11 @@ Alternatively you can just enter these values directly into the input boxes, but
 
 You should now be ready to start creating backups.
 
-## Optional Folder Path
+## Optional Bucket Folder Path
 
 [[images/Screenshot 2020-05-17 at 23.49.29.png]]
 
-You can add an optional bucket prefix, which is a just a folder path within your bucket to save backups. Make sure the path doesn't beging or end with a slash and also only contains letters, numbers and `-`/`_`:
+You can add an optional folder path within your bucket to save backups. Make sure the path doesn't beging or end with a slash and also only contains letters, numbers and `-`/`_`:
 
 Valid examples:
 
