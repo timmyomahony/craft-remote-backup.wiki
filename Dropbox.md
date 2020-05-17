@@ -14,7 +14,11 @@ Login to Dropbox and go to [the developer page](https://www.dropbox.com/develope
 
 [[images/Screenshot 2020-05-16 at 19.18.11.png]]
 
-Create a new app, selecting the "Dropbox API". Then choose "App Folder" for the type of access you need. Finally name your app (this needs to be unique, so something like "Acme Ltd. Craft Remote Backup")
+Create a new app, selecting the "Dropbox API".
+
+Then choose "App Folder" for the type of access you need.
+
+Finally name your app (this needs to be unique to Dropbox, so something like "Acme Ltd. Craft Remote Backup")
 
 [[images/Screenshot 2020-05-16 at 19.10.57.png]]
 
