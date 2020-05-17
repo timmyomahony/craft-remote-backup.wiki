@@ -77,6 +77,8 @@ You should now be ready to start creating backups.
 
 ## Optional Folder Path
 
+[[images/Screenshot 2020-05-17 at 23.49.29.png]]
+
 You can add an optional bucket prefix, which is a just a folder path within your bucket to save backups. Make sure the path doesn't beging or end with a slash and also only contains letters, numbers and `-`/`_`:
 
 Valid examples:
