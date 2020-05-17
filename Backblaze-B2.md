@@ -21,9 +21,9 @@ This is a little bit confusing. To talk to the Backblaze B2 API we need a key pa
 - a *master* key pair or 
 - an *application* keypair.
 
-The latter application keypair gives you more control, but PHP SDK library only supports the former master keypairs.
+The latter application keypair gives you more control, but the PHP SDK library only supports the former master keypairs.
 
-To add to the confusion the term "master key id" and "master app key id" are new terms for what was previously called an "account id" and "master key".
+To add to the confusion the term "master key id" and "master app key id" are new terms that Backblaze are using for what was previously called an "account id" and "master key".
 
 Go to the "App Keys" section in the Backblaze dashboard. You'll need to generate a new master keypair as the key id is only visible once:
 
