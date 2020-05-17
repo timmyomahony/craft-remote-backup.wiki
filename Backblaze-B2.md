@@ -46,7 +46,7 @@ Next we'll create a bucket to hold our backups. Go to the "buckets" sidebar menu
 
 [[images/Screenshot 2020-04-26 at 19.28.11.png]]
 
-And create a new private bucket:
+And create a new **private** bucket:
 
 [[images/Screenshot 2020-04-26 at 19.28.19.png]]
 
