@@ -1,7 +1,7 @@
 To use Dropbox, first install the unofficial PHP SDK `kunalvarma05/dropbox-php-sdk`:
 
 ```bash
-composer require kunalvarma05/dropbox-php-sdk
+composer require kunalvarma05/dropbox-php-sdk:^0.2
 ```
 
 ## Create Dropbox App
@@ -10,7 +10,7 @@ Login to Dropbox and go to [the developer page](https://www.dropbox.com/develope
 
 [[images/Screenshot 2020-05-16 at 19.18.11.png]]
 
-Create a new app, selecting the "Dropbox API". Then choose "App Folder" for the type of access you need. Finally name your app "Craft Remote Backup" (or whatever you want):
+Create a new app, selecting the "Dropbox API". Then choose "App Folder" for the type of access you need. Finally name your app (this needs to be unique, so something like "Acme Ltd. Craft Remote Backup")
 
 [[images/Screenshot 2020-05-16 at 19.10.57.png]]
 
@@ -24,7 +24,7 @@ Then go to the "Oauth2" section and generate a new access token:
 
 This allows us to access the app without having to go through the OAuth flow.
 
-## Create Environment Variables
+## Configure Remote Backup
 
 Configure Remote Backup to use the new Access Token. The best way to do this is to create a `.env` in your project and add the following variables:
 
@@ -38,3 +38,22 @@ Then reference these in the Remote Backup settings page:
 
 [[images/Screenshot 2020-05-17 at 11.40.29.png]]
 
+### Folder Setting
+
+You can optionally choose a subfolder within your Dropbox to place backups using the "Dropbox Folder" setting. If using the setting, make sure your path begins with a slash but doesn't end with a slash. 
+
+For example, these are correct:
+
+- `/put-my-backups/in-here`
+- `/Craft Backups`
+- `/My New Project/Backups`
+
+But these will cause errors:
+
+- `My New Project/Backups`
+- `/files/my-backups/`
+- `files/by-backups/`
+
+## Troubleshooting
+
+If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors.
