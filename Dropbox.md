@@ -1,3 +1,7 @@
+Dropbox is relatively easy to configure. You need to create a new app via their developer dashboard then get your app key, secret key and access token. There _is_ an OAuth flow available for authentication but we avoid that in favour of the access token approach.
+
+---
+
 To use Dropbox, first install the unofficial PHP SDK `kunalvarma05/dropbox-php-sdk`:
 
 ```bash
