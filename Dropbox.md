@@ -2,7 +2,7 @@ Dropbox is relatively easy to configure. You need to create a new app via their 
 
 ## Setup
 
-To use Dropbox, first install the unofficial PHP SDK `kunalvarma05/dropbox-php-sdk`:
+To use Dropbox, first install the unofficial PHP SDK [`kunalvarma05/dropbox-php-sdk`](https://github.com/kunalvarma05/dropbox-php-sdk):
 
 ```bash
 composer require kunalvarma05/dropbox-php-sdk:^0.2
