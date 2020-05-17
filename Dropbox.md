@@ -40,7 +40,7 @@ DROPBOX_ACCESS_TOKEN="..."
 
 Then reference these in the Remote Backup settings page:
 
-[[images/Screenshot 2020-05-17 at 11.40.29.png]]
+[[images/Screenshot 2020-05-17 at 13.40.19.png]]
 
 ### Folder Setting
 
