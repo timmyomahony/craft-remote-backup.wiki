@@ -64,7 +64,7 @@ But these will cause errors:
 
 ## Troubleshooting
 
-If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors.
+If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to folder paths.
 
 ## Notes
 
