@@ -75,6 +75,22 @@ Alternatively you can just enter these values directly into the input boxes, but
 
 You should now be ready to start creating backups.
 
+## Bucket Prefix
+
+You can add an optional bucket prefix, which is a just a folder path within your bucket to save backups. Make sure the path doesn't beging or end with a slash and also only contains letters, numbers and `-`/`_`:
+
+Valid examples:
+
+- `project-xyz/backups`
+- `my-backups`
+
+Invalid example:
+
+- `Project XYZ/backups`
+- `/project-xyz/backups`
+- `/my-backups`
+- `my-backups/`
+
 ## Troubleshooting
 
 If you encounter errors while creating backups you should check the `storage/logs/web.log` and search for "B2" or "errors" to get more details. Usually it's an issue with credentials. 
