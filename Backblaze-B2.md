@@ -10,7 +10,7 @@ composer require gliterd/backblaze-b2:^1.3.0
 
 ## Configure Backblaze
 
-Login to your Backblaze account and make sure you have enabled B2 storage in your `Account > Settings`:
+Login to your Backblaze account and make sure you have enabled B2 storage in your `My Account > My Settings`:
 
 [[images/Screenshot 2020-04-26 at 18.26.22.png]]
 
