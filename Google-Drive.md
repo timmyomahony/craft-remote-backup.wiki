@@ -1,4 +1,4 @@
-Google Drive is one of the more difficult providers to configure. You need to go through the OAuth flow to allow Remove Backup access to your Google Drive. 
+Google Drive is one of the more difficult providers to configure. You need to go through the OAuth flow to allow Remote Backup access to your Google Drive. 
 
 ## Setup
 
