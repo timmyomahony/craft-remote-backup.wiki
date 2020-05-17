@@ -1,7 +1,4 @@
-Dropbox is relatively easy to configure. You need to create a new app via their developer dashboard then get your app key, secret key and access token. A few notes:
-
-- There _is_ an OAuth flow available for authentication but we avoid that in favour of the access token approach.
-- We are using "App Folder" permission type which means Craft Remote Backup only ever has access to its own folder, not your Dropbox at-large. Remote Backup _might_ work with full access, but it's not been tested
+Dropbox is relatively easy to configure. You need to create a new app via their developer dashboard then get your app key, secret key and access token.
 
 ## Setup
 
@@ -64,3 +61,10 @@ But these will cause errors:
 ## Troubleshooting
 
 If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors.
+
+## Notes
+
+A few notes:
+
+- There _is_ an OAuth flow available for authentication but we avoid that in favour of the access token approach.
+- We are using "App Folder" permission type which means Craft Remote Backup only ever has access to its own folder, not your Dropbox at-large. Remote Backup _might_ work with full access, but it's not been tested
