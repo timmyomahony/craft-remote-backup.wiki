@@ -66,7 +66,7 @@ To configure this, you need to get the ID of the folder you want to use. The eas
 
 ## Authenticate via OAuth
 
-Click the "Authenticate with Google Drive" button down the bottom of the settings page.
+Click the "Authenticate with Google Drive" button down the bottom of the settings page. This will bring you to an another auth page. Hit "authenticate":
 
 [[images/Screenshot 2020-05-17 at 14.25.50.png]]
 
