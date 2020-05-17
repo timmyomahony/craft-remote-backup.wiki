@@ -1,3 +1,7 @@
+Backblaze is relatively easy to set up. You need to get the "master" credentials (their naming of these credentials is a little confusing) to you account then create a new bucket to store your backups.
+
+## Setup
+
 To use Backblaze, first make sure to install the unofficial Backblaze PHP SDK [`gliterd/backblaze-b2`](https://github.com/gliterd/backblaze-b2):
 
 ```sh
