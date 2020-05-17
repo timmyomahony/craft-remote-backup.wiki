@@ -2,7 +2,7 @@ Backblaze is relatively easy to set up. You need to get the "master" credentials
 
 ## Setup
 
-To use Backblaze, first make sure to install the unofficial Backblaze PHP SDK [`gliterd/backblaze-b2`](https://github.com/gliterd/backblaze-b2):
+To use Backblaze, first install the unofficial Backblaze PHP SDK [`gliterd/backblaze-b2`](https://github.com/gliterd/backblaze-b2):
 
 ```sh
 composer require gliterd/backblaze-b2:^1.3.0
