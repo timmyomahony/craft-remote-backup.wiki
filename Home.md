@@ -1,6 +1,10 @@
-Here are guides on configuring providers for Craft Remote Backup:
+To use Remote Sync you need to configure a provider to push your remote backups to. Craft Remote Backup supports a number of different providers, but bear in mind that each one has a slighly different configuration and all of them will require you to install a provider-specific PHP SDK.
+
+Here are the currently available providers:
 
 - [Amazon S3](https://github.com/weareferal/craft-remote-backup/wiki/Amazon-S3)
 - [Backblaze B2](https://github.com/weareferal/craft-remote-backup/wiki/Backblaze-B2)
 - [Dropbox](https://github.com/weareferal/craft-remote-backup/wiki/Dropbox)
 - [Google Drive](https://github.com/weareferal/craft-remote-backup/wiki/Google-Drive)
+
+If you have another provider you are interested in using, please leave a new issue or get in touch with [timmy@weareferal.com](mailto:timmy@weareferal.com)

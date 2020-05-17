@@ -1,3 +1,7 @@
+Dropbox is relatively easy to configure. You need to create a new app via their developer dashboard then get your app key, secret key and access token.
+
+## Setup
+
 To use Dropbox, first install the unofficial PHP SDK `kunalvarma05/dropbox-php-sdk`:
 
 ```bash
@@ -36,7 +40,7 @@ DROPBOX_ACCESS_TOKEN="..."
 
 Then reference these in the Remote Backup settings page:
 
-[[images/Screenshot 2020-05-17 at 11.40.29.png]]
+[[images/Screenshot 2020-05-17 at 13.40.19.png]]
 
 ### Folder Setting
 
@@ -57,3 +61,10 @@ But these will cause errors:
 ## Troubleshooting
 
 If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors.
+
+## Notes
+
+A few notes:
+
+- There _is_ an OAuth flow available for authentication but we avoid that in favour of the access token approach.
+- We are using "App Folder" permission type which means Craft Remote Backup only ever has access to its own folder, not your Dropbox at-large. Remote Backup _might_ work with full access, but it's not been tested
