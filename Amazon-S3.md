@@ -124,4 +124,4 @@ Invalid example:
 
 ## Troubleshooting
 
-If you encounter errors while creating backups you should check the `storage/logs/web.log` and search for "AWS" or "errors" to get more details. Usually it's an issue with credentials.
+If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
