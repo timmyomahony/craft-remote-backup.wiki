@@ -34,11 +34,11 @@ On the next page, click the "Attach existing policies directly" tab:
 
 [[images/Screenshot 2020-05-18 at 13.18.44.png]]
 
-This will open a new windows. Hit the "create policy" button:
+This will open a new window. Hit the "create policy" button:
 
 [[images/Screenshot 2020-05-18 at 13.28.45.png]]
 
-Now enter the following text. **Make sure to update the bucket name at the botton if you've got a different name to `craft-remote-backup`**
+Now enter the following text. **Make sure to update the bucket name at the botton if you've got a different name to `craft-remote-backups`**
 
 ```json
 {
@@ -78,7 +78,7 @@ Click save down the bottom and give the policy a new name (`craft-backups`):
 
 Go back to the original window, refresh the contents of the page and search for your new policy. Select it and hit next down the bottom:
 
-[[images/Screenshot 2020-05-18 at 13.28.45.png]]
+[[images/Screenshot 2020-05-18 at 13.20.00.png]]
 
 You can skip over the tags page, then save the new user.
 
@@ -95,7 +95,7 @@ AWS_ACCESS_KEY = "..."
 AWS_SECRET_KEY = "..."
 AWS_REGION = "us-west-1"
 AWS_BUCKET_NAME = "craft-remote-backups"
-AWS_BUCKET_PATH = "project-xyz/"
+AWS_BUCKET_PATH = "project-xyz"
 ```
 
 Now go to the Remote Backup settings page in the Control Panel and save these variables:
