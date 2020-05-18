@@ -64,13 +64,13 @@ But these will cause errors:
 
 Bear in mind, this folder must already exists as Remote Backup will not create it for you (you'll get an error).
 
-## Troubleshooting
-
-If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
-
 ## Notes
 
 A few notes:
 
 - There _is_ an OAuth flow available for authentication but we avoid that in favour of the access token approach.
 - We are using "App Folder" permission type which means Craft Remote Backup only ever has access to its own folder, not your Dropbox at-large. Remote Backup _might_ work with full access, but it's not been tested
+
+## Troubleshooting
+
+If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to credentials or folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
