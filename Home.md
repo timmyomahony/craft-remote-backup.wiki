@@ -7,4 +7,4 @@ Here are the currently available providers:
 - [Dropbox](https://github.com/weareferal/craft-remote-backup/wiki/Dropbox)
 - [Google Drive](https://github.com/weareferal/craft-remote-backup/wiki/Google-Drive)
 
-If you have another provider you are interested in using, please leave a new issue or get in touch with [timmy@weareferal.com](mailto:timmy@weareferal.com)
+If you have another provider you are interested in using, [please leave a new Github issue](https://github.com/weareferal/craft-remote-backup/issues)
