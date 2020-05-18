@@ -84,4 +84,4 @@ To configure this, you need to get the ID of the folder you want to use. The eas
 
 ## Troubleshooting
 
-When creating you credentials, Google simply creates a Google Cloud Platform project and credentials entry for you automatically. If you are having trouble authenticating then log into GCP to get a closer look at the project.
+If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to credentials or folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
