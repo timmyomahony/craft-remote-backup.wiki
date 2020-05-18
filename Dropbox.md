@@ -62,9 +62,11 @@ But these will cause errors:
 - `/files/my-backups/`
 - `files/by-backups/`
 
+Bear in mind, this folder must already exists as Remote Backup will not create it for you (you'll get an error).
+
 ## Troubleshooting
 
-If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to folder paths.
+If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
 
 ## Notes
 
