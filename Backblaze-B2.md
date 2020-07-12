@@ -1,11 +1,13 @@
-Backblaze is relatively easy to set up. You need to get the "master" credentials (their naming of these credentials is a little confusing) to you account then create a new bucket to store your backups.
+Backblaze B2 is easy to set up. You need to create a new bucket and generate credentials for that bucket.
 
 ## Setup
 
-To use Backblaze, first install the unofficial Backblaze PHP SDK [`gliterd/backblaze-b2`](https://github.com/gliterd/backblaze-b2):
+Backblaze B2 implements the AWS S3 SDK exactly, so we can use the same PHP SDK that we would use for an AWS connection. 
+
+Therefore, go get started install  [the official AWS PHP SDK](https://github.com/aws/aws-sdk-php):
 
 ```sh
-composer require gliterd/backblaze-b2:^1.3.0
+composer require aws/aws-sdk-php:^3
 ```
 
 ## Configure Backblaze
@@ -14,62 +16,48 @@ Login to your Backblaze account and make sure you have enabled B2 storage in you
 
 [[images/Screenshot 2020-04-26 at 18.26.22.png]]
 
-## Create Master Key ID and App ID
+### Create Bucket
 
-This is a little bit confusing. To talk to the Backblaze B2 API we need a key pair. There are two types of key pairs you can create with Backblaze: 
+Create a new bucket:
 
-- a *master* key pair or 
-- an *application* keypair.
+[[images/Screenshot 2020-07-12 at 18.35.09.png]]
 
-The latter application keypair gives you more control, but the PHP SDK library only supports the former master keypairs.
+Making sure it's marked "**private**." When created, take note of the region as we'll need to add this to our settings:
 
-To add to the confusion the term "master key id" and "master app key id" are new terms that Backblaze are using for what was previously called an "account id" and "master key".
+[[images/Screenshot 2020-07-12 at 18.36.32.png]]
 
-Go to the "App Keys" section in the Backblaze dashboard. You'll need to generate a new master keypair as the key id is only visible once:
+Take now of the bucket name as we'll be using it in the next step.
 
-[[images/Screenshot 2020-04-26 at 19.19.26.png]]
+### Create an App Key
 
-So here:
+Now go to `App Keys` in the sidebar and click "Add a New Application Key":
 
-- "keyID" = Our master key id
-- "applicationKey" = Our master application key
+[[images/Screenshot 2020-07-12 at 18.38.05.png]]
 
-We'll use these values to configure Remote Backup so jot them down as the application key won't be visible again.
+[[images/Screenshot 2020-07-12 at 18.39.38.png]]
 
-Here is more info on the master keypair:
+- When adding the key, make sure to select the bucket you just created.
+- Also make sure to click "Allow List All Bucket Names"
 
-- https://help.backblaze.com/hc/en-us/articles/360022330274-Locating-the-Master-Application-Key-and-Master-Application-Key-ID-Pair
+Once created, make sure to take note of these details as we'll be using them in the next step (and they don't appear again):
 
-## Create a Bucket
+[[images/Screenshot 2020-07-12 at 18.41.06.png]]
 
-Next we'll create a bucket to hold our backups. Go to the "buckets" sidebar menu item:
-
-[[images/Screenshot 2020-04-26 at 19.28.11.png]]
-
-And create a new **private** bucket:
-
-[[images/Screenshot 2020-04-26 at 19.28.19.png]]
-
-It should look like this:
-
-[[images/Screenshot 2020-04-26 at 19.28.31.png]]
-
-Take note of the bucket name as we'll be using it in the next step.
-
-## Create Environment Variables
+## Configure Craft
 
 We now need to configure Remote Backup to use our bucket. The best way to do this is to create some environment variables in our Craft project's `.env` file:
 
 ```
 BACKBLAZE_B2_MASTER_KEY_ID="..."
 BACKBLAZE_B2_MASTER_APP_KEY="..."
-BACKBLAZE_B2_BUCKET_NAME="feral-backups"
-BACKBLAZE_B2_BUCKET_PATH="craft-backups/craft-test"
+BACKBLAZE_B2_REGION_NAME="us-west-002" # don't include the "s3"
+BACKBLAZE_B2_BUCKET_NAME="craft-backups"
+BACKBLAZE_B2_BUCKET_PATH="mysite"
 ```
 
-And then reference these in the settings page of Remote Sync:
+And then reference these in the settings page of Remote Backup:
 
-[[images/Screenshot 2020-05-17 at 23.53.02.png]]
+[[images/Screenshot 2020-07-12 at 18.44.28.png]]
 
 Alternatively you can just enter these values directly into the input boxes, but this means these values will be committed to your `projects.yaml` file.
 
