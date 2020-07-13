@@ -84,3 +84,23 @@ Invalid example:
 ## Troubleshooting
 
 If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to credentials or folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
+
+### Malformed Access Key ID
+
+If you are noticing an error in the logs similar to:
+
+```
+2020-07-13 17:29:03 [-][1][-][trace][yii\base\InlineAction::runWithParams] Running action: weareferal\remotebackup\controllers\RemoteBackupController::actionListDatabases()
+2020-07-13 17:29:04 [-][1][-][error][Aws\S3\Exception\S3Exception] exception 'Aws\S3\Exception\S3Exception' with message 'Error executing "ListObjects" on "https://craft-backup.s3.us-west-002.backblazeb2.com/?prefix=craft-remote-sync%2Fcraft-test&encoding-type=url"; AWS HTTP error: Client error: `GET https://craft-backup.s3.us-west-002.backblazeb2.com/?prefix=craft-remote-sync%2Fcraft-test&encoding-type=url` resulted in a `403 Forbidden` response:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Error>
+    <Code>InvalidAccessKeyId</Code>
+    <Message>Malform (truncated...)
+ InvalidAccessKeyId (client): Malformed Access Key Id - <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Error>
+    <Code>InvalidAccessKeyId</Code>
+    <Message>Malformed Access Key Id</Message>
+</Error>
+```
+
+Make sure that you are using a regular app key and not the _master_ app key from your Backblaze account. To access Backblaze using the S3 PHP SDK you need to set up a specific app key that has access to your new bucket.
