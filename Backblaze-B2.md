@@ -30,7 +30,16 @@ Take now of the bucket name as we'll be using it in the next step.
 
 ### Create an App Key
 
-Now go to `App Keys` in the sidebar and click "Add a New Application Key":
+Now go to `App Keys` in the sidebar and click "Add a New Application Key".
+
+Bear in mind that Backblaze offers two key types when programmatically accessing their API:
+
+- a _master_ application key
+- an application key
+
+This is a bit confusing. The former _master_ application key gives access to everything. A non-master application key allows you to narrow down access to particular features instead.
+
+**We want to use a regular application key, not a master key** (the Backblaze B2 API won't work with the PHP SDK if we use a master key)
 
 [[images/Screenshot 2020-07-12 at 18.38.05.png]]
 
