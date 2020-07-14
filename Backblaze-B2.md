@@ -48,8 +48,8 @@ Once created, make sure to take note of these details as we'll be using them in 
 We now need to configure Remote Backup to use our bucket. The best way to do this is to create some environment variables in our Craft project's `.env` file:
 
 ```
-BACKBLAZE_B2_MASTER_KEY_ID="..."
-BACKBLAZE_B2_MASTER_APP_KEY="..."
+BACKBLAZE_B2_KEY_ID="..."
+BACKBLAZE_B2_APP_KEY="..."
 BACKBLAZE_B2_REGION_NAME="us-west-002" # don't include the "s3"
 BACKBLAZE_B2_BUCKET_NAME="craft-backups"
 BACKBLAZE_B2_BUCKET_PATH="mysite"
@@ -57,7 +57,7 @@ BACKBLAZE_B2_BUCKET_PATH="mysite"
 
 And then reference these in the settings page of Remote Backup:
 
-[[images/Screenshot 2020-07-12 at 18.44.28.png]]
+[[images/Screenshot 2020-07-14 at 09.59.40.png]]
 
 Alternatively you can just enter these values directly into the input boxes, but this means these values will be committed to your `projects.yaml` file.
 
