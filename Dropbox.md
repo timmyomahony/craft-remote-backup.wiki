@@ -74,3 +74,12 @@ A few notes:
 ## Troubleshooting
 
 If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to credentials or folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
+
+### 409 Conflict
+
+If you see an error like the following in your logs:
+
+> Client error: `POST https://api.dropboxapi.com/2/files/list_folder` resulted in a `409 Conflict` response:
+{"error_summary": "path/not_found/", "error": {".tag": "path", "path": {".tag": "not_found"}}}
+
+You need to make sure that the folder you listed in the "Dropbox Folder" setting already exists. 
