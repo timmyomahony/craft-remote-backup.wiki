@@ -48,7 +48,14 @@ Then reference these in the Remote Backup settings page:
 
 ### Folder Setting
 
-You can optionally choose a subfolder within your Dropbox to place backups using the "Dropbox Folder" setting. If using the setting, make sure your path begins with a slash but doesn't end with a slash. 
+Dropbox will automatically create a "Craft Remote Backup" folder within the "Apps" folder:
+
+[[images/Screenshot 2020-12-11 at 12.17.35.png]]
+
+If you leave the "Dropbox Folder" setting in Remote Backup empty, your backups will be 
+placed directly into this folder.
+
+You can optionally choose a subfolder within this folder by setting the "Dropbox Folder" setting. If using the setting, make sure your path begins with a slash but doesn't end with a slash. 
 
 For example, these are correct:
 
