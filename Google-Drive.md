@@ -1,4 +1,4 @@
-Google Drive is one of the more difficult providers to configure. You need to go through the OAuth flow to allow Remote Backup access to your Google Drive. 
+Google Drive is one of the more difficult providers to configure. You need to enable the "Drive API" via the Google Cloud Console (which may require setting up an account and adding payment details) and then go through the OAuth flow to allow Remote Backup access to your Google Drive. 
 
 ## Setup
 
