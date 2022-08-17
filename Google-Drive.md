@@ -10,25 +10,18 @@ composer require google/apiclient:"^2.0"
 
 ## Setup Google Drive
 
-First go to the [PHP Quickstart example](https://developers.google.com/drive/api/v3/quickstart/php) and click the "Enable the Drive API" button (while logged into your Google Drive):
+Go the [developer documentation](https://developers.google.com/workspace/guides/create-project) for details on how to get access to the Drive API.
 
-[[images/Screenshot 2020-05-17 at 13.51.42.png]]
+Here's a brief rundown:
 
-Give your project a name and accept the agreement:
+[First create a project in Google Cloud Console](https://developers.google.com/workspace/guides/create-project)
 
-[[images/Screenshot 2020-05-17 at 14.09.30.png]]
+[Enable the "Drive API"](https://developers.google.com/workspace/guides/enable-apis)
 
-This will bring up a dialog to configure your OAuth client. Select "Desktop App":
 
-[[images/Screenshot 2020-05-17 at 13.52.55.png]]
 
-You'll then be given your credentials:
-
-[[images/Screenshot 2020-05-17 at 13.53.36.png]]
 
 Make sure to download the "client configuration" and note your Client ID and Client Secret.
-
-**Note:** the page is actually just creating a Google Cloud Platform project and API credentials in the background.
 
 ## Configure Remote Backup
 
