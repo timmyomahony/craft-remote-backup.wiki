@@ -18,8 +18,25 @@ Here's a brief rundown:
 
 [Enable the "Drive API"](https://developers.google.com/workspace/guides/enable-apis)
 
+[[images/CleanShot 2022-08-17 at 22.25.43@2x.png]]
 
+[[images/CleanShot 2022-08-17 at 22.26.03@2x.png]]
 
+[[images/CleanShot 2022-08-17 at 22.26.47@2x.png]]
+
+Now create new credentials:
+
+[[images/CleanShot 2022-08-17 at 22.29.23@2x.png]]
+
+Make sure to select "user data":
+
+[[images/CleanShot 2022-08-17 at 22.29.37@2x.png]]
+
+[[images/CleanShot 2022-08-17 at 22.30.52@2x.png]]
+
+You can skip "scopes".
+
+[[images/CleanShot 2022-08-17 at 22.31.27@2x.png]]
 
 Make sure to download the "client configuration" and note your Client ID and Client Secret.
 
