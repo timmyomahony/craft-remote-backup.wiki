@@ -18,27 +18,35 @@ Here's a brief rundown:
 
 [Enable the "Drive API"](https://developers.google.com/workspace/guides/enable-apis)
 
-[[images/CleanShot 2022-08-17 at 22.25.43@2x.png]]
+Then go to "credentials" and "create credentials":
 
-[[images/CleanShot 2022-08-17 at 22.26.03@2x.png]]
+[[images/google-1.png]]
 
-[[images/CleanShot 2022-08-17 at 22.26.47@2x.png]]
+Select "OAuth Client ID":
 
-Now create new credentials:
+[[images/google-2.png]]
 
-[[images/CleanShot 2022-08-17 at 22.29.23@2x.png]]
+Select "Web application":
 
-Make sure to select "user data":
+[[images/google-3.png]]
 
-[[images/CleanShot 2022-08-17 at 22.29.37@2x.png]]
+Make sure to add the redirect URL. This should look like:
 
-[[images/CleanShot 2022-08-17 at 22.30.52@2x.png]]
+```
+https://craft-4-plugins-test.ddev.site/admin/remote-backup/google-drive/auth-redirect
+```
 
-You can skip "scopes".
+Where `craft-4-plugins-test.ddev.site` matches the hostname of the server you are backing up from. For example, if you want to use this in production, this should be domain to your production site.
 
-[[images/CleanShot 2022-08-17 at 22.31.27@2x.png]]
+[[images/google-4.png]]
 
-Make sure to download the "client configuration" and note your Client ID and Client Secret.
+Make sure to download the JSON file:
+
+[[images/google-5.png]]
+
+It should look something like this:
+
+[[images/google-6.png]]
 
 ## Configure Remote Backup
 
