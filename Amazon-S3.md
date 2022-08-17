@@ -38,7 +38,7 @@ This will open a new window. Hit the "create policy" button:
 
 [[images/Screenshot 2020-05-18 at 13.28.45.png]]
 
-Now enter the following text. **Make sure to update the bucket name at the botton if you've got a different name to `craft-remote-backups`**
+Now enter the following text. **Make sure to update the bucket name at the bottom if you've got a different name to `craft-remote-backups`**
 
 ```json
 {
