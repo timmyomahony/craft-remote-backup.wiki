@@ -5,7 +5,7 @@ Dropbox is relatively easy to configure. You need to create a new app via their 
 To use Dropbox, first install the unofficial PHP SDK [`kunalvarma05/dropbox-php-sdk`](https://github.com/kunalvarma05/dropbox-php-sdk):
 
 ```bash
-composer require kunalvarma05/dropbox-php-sdk:^0.2
+composer require kunalvarma05/dropbox-php-sdk:^0.4
 ```
 
 ## Create Dropbox App
@@ -14,23 +14,32 @@ Login to Dropbox and go to [the developer page](https://www.dropbox.com/develope
 
 [[images/Screenshot 2020-05-16 at 19.18.11.png]]
 
-Create a new app, selecting the "Scoped access" API.
+Create a new app:
 
-Then choose "App Folder" for the type of access you need.
+[[images/dropbox-1.png]]
 
-Finally name your app (this needs to be unique to Dropbox, so something like "Acme Ltd. Craft Remote Backup")
+- Selecting the "Scoped access" API
+- Choose "App Folder" for the type of access you need.
+- Name your app (this needs to be unique to Dropbox, so something like "Acme Ltd. Craft Remote Backup")
 
-[[images/Screenshot 2020-05-16 at 19.10.57.png]]
-
-On the next page, first note down your "App Key" and "App Secret":
+On the next page (the "settings" tab) first note down your "App Key" and "App Secret":
 
 [[images/Screenshot 2020-05-17 at 11.33.48.png]]
 
-Then go to the "Oauth2" section and generate a new access token:
+Then scroll down to the "Oauth2" section and generate a new access token:
 
 [[images/Screenshot 2020-05-16 at 19.11.49.png]]
 
 This allows us to access the app without having to go through the OAuth flow.
+
+Finally, go to the "Permissions" tab and enable:
+
+- `files.metadata.write`
+- `files.metadata.read`
+- `files.content.write`
+- `files.content.write`
+
+[[images/dropbox-2.png]]
 
 ## Configure Remote Backup
 
