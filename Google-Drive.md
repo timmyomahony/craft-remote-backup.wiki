@@ -30,21 +30,21 @@ Select "Web application":
 
 [[images/google-3.png]]
 
+
+[[images/google-4.png]]
+
+
 Make sure to add the redirect URL. This should look like:
 
-```
+```sh
 https://craft-4-plugins-test.ddev.site/admin/remote-backup/google-drive/auth-redirect
 ```
 
 Where `craft-4-plugins-test.ddev.site` matches the hostname of the server you are backing up from. For example, if you want to use this in production, this should be domain to your production site.
 
-[[images/google-4.png]]
-
-Make sure to download the JSON file:
-
 [[images/google-5.png]]
 
-It should look something like this:
+Make sure to download the JSON file. It should look something like this:
 
 [[images/google-6.png]]
 
@@ -55,7 +55,7 @@ We now need to add our credentials to Remote Backup. The easiest way to do this 
 ```sh
 GOOGLE_DRIVE_CLIENT_ID="..."
 GOOGLE_DRIVE_CLIENT_SECRET="..."
-GOOGLE_DRIVE_REDIRECT_URL="http://localhost:8888/admin/remote-backup/google-drive/auth-redirect"
+GOOGLE_DRIVE_REDIRECT_URL="https://craft-4-plugins-test.ddev.site/admin/remote-backup/google-drive/auth-redirect"
 GOOGLE_DRIVE_PROJECT_NAME="..."
 ```
 
