@@ -77,7 +77,7 @@ But these will cause errors:
 - `/files/my-backups/`
 - `files/by-backups/`
 
-Bear in mind, this folder must already exists as Remote Backup will not create it for you (you'll get an error).
+Bear in mind, **this folder must already exists as Remote Backup will not create it for you (you'll get an error)**.
 
 ## Notes
 
