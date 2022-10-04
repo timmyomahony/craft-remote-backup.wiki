@@ -119,3 +119,15 @@ To configure this, you need to get the ID of the folder you want to use. The eas
 ## Troubleshooting
 
 If you are encountering errors, first check your credentials. After that, have a look in `storage/logs/web.log` for errors. Usually these issues are related to credentials or folder paths. If you're still having trouble, [please leave an issue](https://github.com/weareferal/craft-remote-backup/issues) and we'll follow up asap.
+
+## Undefined variable `$client`
+
+If you get something like this:
+
+> yii\\base\\ErrorException(code: 2): Undefined variable $client at /var/www/craft-remote-core/src/services/providers/GoogleDriveProvider.php:133
+
+Make sure you've installed the client:
+
+```sh
+composer require google/apiclient:"^2"
+```
