@@ -75,6 +75,8 @@ Now open the Remote Backup setting page and connect these environment variables:
 
 [[images/Screenshot 2020-05-17 at 14.24.40.png]]
 
+See the "Folder Configuration" section below for more on the last setting.
+
 ## Authenticate via OAuth
 
 Click the "Authenticate with Google Drive" button down the bottom of the settings page. This will bring you to an another auth page. Hit "authenticate":
