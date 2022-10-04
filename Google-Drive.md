@@ -1,4 +1,4 @@
-Google Drive is one of the more difficult providers to configure. You need to enable the "Drive API" via the Google Cloud Console (which may require setting up an account and adding payment details) and then go through the OAuth flow to allow Remote Backup access to your Google Drive. 
+Google Drive is one of the more difficult providers to configure. You need to configure a new Google Cloud Console project (which may require setting up an account and adding payment details), then enable the "Drive API", then configure credentials and finally go through the OAuth flow to allow Remote Backup access to your Google Drive. 
 
 ## Setup
 
@@ -16,20 +16,27 @@ Follow [this link in the Google Documentation to create a new project in the Goo
 
 1. [Open the Google Cloud Console](https://console.cloud.google.com/)
 2. Click the top-left hamburger menu and go to "IAM & Admin > Create a Project."
-3. Click "Create"
+3. Click "Create".
+4. Give it a name. You can ignore the other fields.
 
 Next [enable the "Drive API"](https://developers.google.com/workspace/guides/enable-apis).
 
 1. Click the top-left hamburger menu again and this time go to "APIs & Services > Library".
-2. Click "Credentials" and then "Create Credentials"
+2. Click "Enabled APIs & Services" in the left-hand menu, then "Enable APIs and Services" button up-top.
+3. Search for "Drive API" then click "Google Drive API"
+4. Click "Enable"
+
+Next you need to configure credentials.
+
+1. Click "Credentials" and then "Create Credentials"
 
 [[images/google-1.png]]
 
-3. Select "OAuth Client ID":
+2. Select "OAuth Client ID":
 
 [[images/google-2.png]]
 
-4. At this point, you might be asked to "configure consent screen"
+3. At this point, you might be asked to "configure consent screen"
   - Add an "App name", "User support email" and "Developer contact information"
   - You can skip the "Scopes" and "Summary" pages
   - Go back to the "Credentials" screen once created
