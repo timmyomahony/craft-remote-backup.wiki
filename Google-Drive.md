@@ -12,21 +12,28 @@ composer require google/apiclient:"^2.0"
 
 Go the [developer documentation](https://developers.google.com/workspace/guides/create-project) for details on how to get access to the Drive API.
 
-Here's a brief rundown:
+Follow [this link in the Google Documentation to create a new project in the Google Cloud Console](https://developers.google.com/workspace/guides/create-project). Briefly, the steps are:
 
-[First create a project in Google Cloud Console](https://developers.google.com/workspace/guides/create-project)
+1. [Open the Google Cloud Console](https://console.cloud.google.com/)
+2. Click the top-left hamburger menu and go to "IAM & Admin > Create a Project."
+3. Click "Create"
 
-[Enable the "Drive API"](https://developers.google.com/workspace/guides/enable-apis)
+Next [enable the "Drive API"](https://developers.google.com/workspace/guides/enable-apis).
 
-Then go to "credentials" and "create credentials":
+1. Click the top-left hamburger menu again and this time go to "APIs & Services > Library".
+2. Click "Credentials" and then "Create Credentials"
 
 [[images/google-1.png]]
 
-Select "OAuth Client ID":
+3. Select "OAuth Client ID":
 
 [[images/google-2.png]]
 
-Select "Web application":
+4. At this point, you might be asked to "configure consent screen"
+  - Add an "App name", "User support email" and "Developer contact information"
+  - You can skip the "Scopes" and "Summary" pages
+  - Go back to the "Credentials" screen once created
+4. Select "Web application":
 
 [[images/google-3.png]]
 
@@ -34,7 +41,7 @@ Select "Web application":
 [[images/google-4.png]]
 
 
-Make sure to add the redirect URL. This should look like:
+5. Make sure to add the redirect URL. This should look like:
 
 ```sh
 https://craft-4-plugins-test.ddev.site/admin/remote-backup/google-drive/auth-redirect
@@ -44,7 +51,7 @@ Where `craft-4-plugins-test.ddev.site` matches the hostname of the server you ar
 
 [[images/google-5.png]]
 
-Make sure to download the JSON file. It should look something like this:
+6. Make sure to download the JSON file. It should look something like this:
 
 [[images/google-6.png]]
 
