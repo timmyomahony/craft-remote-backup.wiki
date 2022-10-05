@@ -4,7 +4,7 @@ Here are the currently available providers:
 
 - [Amazon S3](https://github.com/weareferal/craft-remote-backup/wiki/Amazon-S3)
 - [Backblaze B2](https://github.com/weareferal/craft-remote-backup/wiki/Backblaze-B2)
-- [Dropbox](https://github.com/weareferal/craft-remote-backup/wiki/Dropbox)
+- ~~[Dropbox](https://github.com/weareferal/craft-remote-backup/wiki/Dropbox)~~ (Currently not working)
 - [Google Drive](https://github.com/weareferal/craft-remote-backup/wiki/Google-Drive)
 - [Digital Ocean Spaces](https://github.com/weareferal/craft-remote-backup/wiki/Digital-Ocean-Spaces)
 
