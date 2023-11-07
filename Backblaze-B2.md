@@ -1,3 +1,9 @@
+> ⚠️ **Documentation has moved**
+> 
+> The documentation for this plugin has moved to its own dedicated website: [https://craft-plugins.timmyomahony.com/remote-backup](https://craft-plugins.timmyomahony.com/remote-backup). Please go there for up-to-date configuration guides.
+
+---
+
 Backblaze B2 is easy to set up. You need to create a new bucket and generate credentials for that bucket.
 
 ## Setup
