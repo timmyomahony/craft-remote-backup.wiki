@@ -1,3 +1,9 @@
+> ⚠️ **Documentation has moved**
+> 
+> The documentation for this plugin has moved to its own dedicated website: [https://craft-plugins.timmyomahony.com/remote-backup](https://craft-plugins.timmyomahony.com/remote-backup). Please go there for up-to-date configuration guides.
+
+---
+
 S3 is moderately easy to set up. You need to create an AWS account then create a new S3 bucket. Finally you need to create a user that has programmatic access to that bucket and use the access credentials of that user to connect via Remote Backup.
 
 ## Setup
