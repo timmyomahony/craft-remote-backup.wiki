@@ -1,3 +1,9 @@
+> ⚠️ **Documentation has moved**
+> 
+> The documentation for this plugin has moved to its own dedicated website: [https://craft-plugins.timmyomahony.com/remote-backup](https://craft-plugins.timmyomahony.com/remote-backup). Please go there for up-to-date configuration guides.
+
+---
+
 Google Drive is one of the more difficult providers to configure. You need to configure a new Google Cloud Console project (which may require setting up an account and adding payment details), then enable the "Drive API", then configure credentials and finally go through the OAuth flow to allow Remote Backup access to your Google Drive. 
 
 ## Setup
