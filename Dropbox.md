@@ -1,3 +1,9 @@
+> ⚠️ **Documentation has moved**
+> 
+> The documentation for this plugin has moved to its own dedicated website: [https://craft-plugins.timmyomahony.com/remote-backup](https://craft-plugins.timmyomahony.com/remote-backup). Please go there for up-to-date configuration guides.
+
+---
+
 Dropbox is relatively easy to configure. You need to create a new app via their developer dashboard then get your app key, secret key and access token.
 
 ## Setup
